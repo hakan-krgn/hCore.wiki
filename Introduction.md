@@ -20,7 +20,7 @@ hCore (in a nutshell) gives you a chance to:
 
 
 # How To Initialize HCore To Your Plugin
-You have to just go through your plugin's main class and add
+If hCore.jar doesn't exist in your plugins folder, you have to just go through your plugin's main class and add
 
 `HCore.initialize(plugin)`
 
