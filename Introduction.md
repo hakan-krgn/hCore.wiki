@@ -15,7 +15,7 @@ hCore (in a nutshell) gives you a chance to:
 * Creating client-side **world borders** for players
 * Creating and managing **itemstacks** easily via **HItemStack** class
 * Creating and managing **yamls** easily via **HYaml** class
-* **Checking** players are they **spamming** or not
+* **Checking** players if they **spamming** or not
 
 
 
