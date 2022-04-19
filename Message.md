@@ -9,9 +9,9 @@ With this system you can send diffrent types of messages to players.
 **Boss Bars**
 
 ```java
-HBossBar myBossBar = HCore.createBossBar("Title", HBarColor.WHITE, HBarStyle.SOLID); // created bossbar as white
-myBossBar.setColor(HBarColor.RED); // changed it's color to red 
-myBossBar.addPlayer(player); // allowed player to see the bossbar
+HBossBar myBossBar = HCore.createBossBar("Title", HBarColor.WHITE, HBarStyle.SOLID); // creates bossbar with color white
+myBossBar.setColor(HBarColor.RED); // changes it's color to red 
+myBossBar.addPlayer(player); // allows player to see the bossbar
 ```
 
 **Titles**
