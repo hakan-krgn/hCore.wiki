@@ -7,7 +7,7 @@ With this feature you don't need plugin.yml commands anymore.
 Just use it like 
 
 ```java 
-HCore.registerCommands(new ExampleCommandClass("examplecommand", "alias", "anotheralias"));
+HCore.registerCommands(new ExampleCommandClass("examplecommand", "example", "ex")); // registered ExampleCommandClass as "examplecommand" with aliases "example" and "ex" all three usages will trigger the ExampleCommandClass without any problem.
 ```
 ## Database System
 
@@ -140,9 +140,9 @@ myHologram.addPlayer(player);
 At the final point our code should look like ;
 
 ```java
-HHologram myHologram = HCore.createHologram("MyHologram", player.getLocation());
-myHologram.addLine("Hi ! That's the first line").addLine("And that's the second line");
-myHologram.addPlayer(player);
+HHologram myHologram = HCore.createHologram("MyHologram", player.getLocation()); // created a HHologram object with text "MyHologram" at player's location
+myHologram.addLine("Hi ! That's the first line").addLine("And that's the second line"); // added two lines to hologram
+myHologram.addPlayer(player); // allowed player to see the hologram
 ```
 
 ## Message System
@@ -152,21 +152,22 @@ With this system you can send diffrent types of messages to players.
 Let's start with boss bars
 
 ```java
-HBossBar myBossBar = HCore.createBossBar("Title", HBarColor.WHITE, HBarStyle.SOLID);
-myBossBar.addPlayer(player);
+HBossBar myBossBar = HCore.createBossBar("Title", HBarColor.WHITE, HBarStyle.SOLID); // created bossbar as white
+myBossBar.setColor(HBarColor.RED); // changed it's color to red 
+myBossBar.addPlayer(player); // allowed player to see the bossbar
 ```
 
 and then here's how to use titles.
 
 ```java
-HTitle myTitle = new HTitle("Title", "Subtitle", 5, 3, 2);
-HCore.sendTitle(player, myTitle);
+HTitle myTitle = new HTitle("Title", "Subtitle", 5, 3, 2); // created a title with title "Title" and subtitle "Subtitle" which fades
+HCore.sendTitle(player, myTitle); // sent title to player
 ```
 
 finally, action bars
 
 ```java
-HCore.sendActionBar(player, "Welcome, "+player.getDisplayName());
+HCore.sendActionBar(player, "Welcome, "+player.getDisplayName()); // sent a simple actionbar to player with string "Welcome, playerName"
 ```
 
 
