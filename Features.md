@@ -145,7 +145,28 @@ myHologram.addLine("Hi ! That's the first line").addLine("And that's the second 
 myHologram.addPlayer(player);
 ```
 
+## Message System
 
+With this system you can send diffrent types of messages to players. 
 
+Let's start with boss bars
+
+```java
+HBossBar myBossBar = HCore.createBossBar("Title", HBarColor.WHITE, HBarStyle.SOLID);
+myBossBar.addPlayer(player);
+```
+
+and then here's how to use titles.
+
+```java
+HTitle myTitle = new HTitle("Title", "Subtitle", 5, 3, 2);
+HCore.sendTitle(player, myTitle);
+```
+
+finally, action bars
+
+```java
+HCore.sendActionBar(player, "Welcome, "+player.getDisplayName());
+```
 
 
