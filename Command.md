@@ -26,5 +26,5 @@ public class ExampleCommand extends HCommandExecutor {
 ```
 
 ```java 
-HCore.registerCommands(new ExampleCommand("examplecommand", "example", "ex")); // registered ExampleCommand as "examplecommand" with aliases "example" and "ex" all three usages will trigger the ExampleCommandClass without any problem.
+HCore.registerCommands(new ExampleCommand("examplecommand", "example", "ex")); // registers ExampleCommand as "examplecommand" with aliases "example" and "ex" all three usages will trigger the ExampleCommandClass without any problem.
 ```
