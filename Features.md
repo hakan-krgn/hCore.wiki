@@ -167,7 +167,7 @@ HCore.sendTitle(player, myTitle); // sent title to player
 finally, action bars
 
 ```java
-HCore.sendActionBar(player, "Welcome, "+player.getDisplayName()); // sent a simple actionbar to player with string "Welcome, playerName"
+HCore.sendActionBar(player, "Welcome, " + player.getDisplayName()); // sent a simple actionbar to player with string "Welcome, playerName"
 ```
 
 
