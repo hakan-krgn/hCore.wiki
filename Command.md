@@ -9,7 +9,7 @@ Just use it like example.
 ## Example 
 
 ```java 
-HCore.registerCommands(new ExampleCommandClass("examplecommand", "example", "ex")); // registered ExampleCommandClass as "examplecommand" with aliases "example" and "ex" all three usages will trigger the ExampleCommandClass without any problem.
+HCore.registerCommands(new ExampleCommand("examplecommand", "example", "ex")); // registered ExampleCommand as "examplecommand" with aliases "example" and "ex" all three usages will trigger the ExampleCommandClass without any problem.
 ```
 
 ```java
