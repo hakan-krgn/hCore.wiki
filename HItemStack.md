@@ -7,9 +7,9 @@ HItemStack class is a new alternative to ItemStack. With this feature you can ea
 ## Example
 
 ```java
-HItemStack myItem = new HItemStack(Material.DIAMOND_SWORD); // created a diamond sword
-myItem.addEnchant(Enchantment.DAMAGE_ALL, 2); // added sharpness 2 to diamond sword
-ItemMeta meta = myItem.getItemMeta(); // got meta of diamond sword
-meta.setDisplayName("My Sword"); // renamed the sword
-myItem.setItemMeta(meta); // applied changes to sword
+HItemStack hItemStack = new HItemStack(Material.DIAMOND_SWORD) // creates HItemStack with Material.DIAMOND
+        .name("test") // changes name
+        .glow(true) // sets glow status
+        .addItemFlags(ItemFlag.HIDE_ENCHANTS) // adds item flag
+        .addEnchant(Enchantment.DAMAGE_ALL, 1); // adds Enchantment.DAMAGE_ALL with level 1
 ```
