@@ -8,9 +8,9 @@ You can easily send packets to specific players or listen packets.
 
 ### How to send a packet to player
 ```java
-HCore.sendPacket(player, new PacketPlayOutArmAnimation());
+HCore.sendPacket(player, new PacketPlayOutArmAnimation()); // sent PacketPlayOutArmAnimation() packet to player
 
-HCore.sendPacket(player, new PacketPlayInAdvancements());
+HCore.sendPacket(player, new PacketPlayInAdvancements()); // sent PacketPlayInAdvancements() packet to player
 ```
 
 ### How to listen of any packet
