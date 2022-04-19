@@ -160,7 +160,7 @@ myBossBar.addPlayer(player); // allowed player to see the bossbar
 and then here's how to use titles.
 
 ```java
-HTitle myTitle = new HTitle("Title", "Subtitle", 5, 3, 2); // created a title with title "Title" and subtitle "Subtitle" which fades
+HTitle myTitle = new HTitle("Title", "Subtitle", 5, 3, 2); // created a title with title "Title" and subtitle "Subtitle" which appears in 3 ticks, disappears in 2 ticks so totally exists for 5 ticks
 HCore.sendTitle(player, myTitle); // sent title to player
 ```
 
