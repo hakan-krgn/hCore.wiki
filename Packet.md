@@ -13,7 +13,7 @@ HCore.sendPacket(player, new PacketPlayOutArmAnimation());
 HCore.sendPacket(player, new PacketPlayInAdvancements());
 ```
 
-### How to listen of any packet.
+### How to listen of any packet
 ```java
 @EventHandler
 public void onPacketEvent(@Nonnull PacketEvent event) {
