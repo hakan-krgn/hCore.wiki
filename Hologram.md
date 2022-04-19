@@ -25,7 +25,7 @@ myHologram.addPlayer(player);
 ## Example
 
 ```java
-HHologram myHologram = HCore.createHologram("MyHologram", player.getLocation()); // created a HHologram object with text "MyHologram" at player's location
-myHologram.addLine("Hi ! That's the first line").addLine("And that's the second line"); // added two lines to hologram
-myHologram.addPlayer(player); // allowed player to see the hologram
+HHologram myHologram = HCore.createHologram("MyHologram", player.getLocation()); // creates a HHologram object with text "MyHologram" at player's location
+myHologram.addLine("Hi ! That's the first line").addLine("And that's the second line"); // adds two lines to hologram
+myHologram.addPlayer(player); // allows player to see the hologram
 ```
