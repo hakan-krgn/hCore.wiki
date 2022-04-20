@@ -21,7 +21,6 @@ public class ExampleInventory extends HInventory {
         super.setItem(0, new ItemStack(Material.DIAMOND), event -> {
             player.playSound(player.getLocation(), Sound.CLICK, 1, 1); // plays sound when player clicks on the item
             Bukkit.broadcastMessage("You clicked a diamond with " + event.getClick().name()); // sends message when player clicks on the item
-
         });
 
         super.setItem(1, new ItemStack(Material.BARRIER), event -> {
