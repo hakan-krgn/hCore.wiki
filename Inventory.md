@@ -10,7 +10,7 @@ With this feature you can easily create and manage advanced inventory guis.
 public class ExampleInventory extends HInventory {
 
     public ExampleInventory(@NotNull String id, @NotNull String title, int size, @NotNull InventoryType type, @NotNull Set<Option> options) {
-        super(id, title, size, type, options);
+        super(id, title, size, type, options); // this is how we build our inventory
         super.removeOption(Option.CLOSABLE); // now our menu isn't closable
     }
 
