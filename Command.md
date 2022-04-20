@@ -12,14 +12,14 @@ Just use it like example.
 public class ExampleCommand extends HCommandExecutor {
 
     public ExampleCommand(@NotNull String command, @NotNull String... aliases) {
-        super(command, null, aliases);
+        super(command, null, aliases); // creates a command with name "command" and with aliases "aliases"
     }
 
     @Override
     public void onCommand(@NotNull CommandSender commandSender, @NotNull String[] args) {
-        if (commandSender instanceof Player) {
-            Player player = (Player) commandSender;
-            player.sendMessage(args[0]);
+        if (commandSender instanceof Player) { // if commendSender is a player
+            Player player = (Player) commandSender; // casts commandSender as player
+            player.sendMessage(args[0]); // and sends argument 0 to the player as message
         }
     }
 }
