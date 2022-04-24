@@ -15,6 +15,6 @@
 * [Inventory](https://github.com/hakan-krgn/hCore/wiki/Inventory)
 * [Sign](https://github.com/hakan-krgn/hCore/wiki/Sign)
 * [WorldBorder](https://github.com/hakan-krgn/hCore/wiki/WorldBorder)
-* [HItemStack](https://github.com/hakan-krgn/hCore/wiki/HItemStack)
+* [HItemBuilder](https://github.com/hakan-krgn/hCore/wiki/HItemBuilder)
 * [HYaml](https://github.com/hakan-krgn/hCore/wiki/HYaml)
 * [HSpam](https://github.com/hakan-krgn/hCore/wiki/HSpam)
