@@ -4,7 +4,8 @@
 
 
 ### Features
-* [Command](https://github.com/hakan-krgn/hCore/wiki/Command)
+* [Annotation Command](https://github.com/hakan-krgn/hCore/wiki/AnnotationCommand)
+* [NPC](https://github.com/hakan-krgn/hCore/wiki/NPC)
 * [Database](https://github.com/hakan-krgn/hCore/wiki/Database)
 * [Hologram](https://github.com/hakan-krgn/hCore/wiki/Hologram)
 * [Message](https://github.com/hakan-krgn/hCore/wiki/Message)
