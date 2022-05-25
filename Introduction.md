@@ -4,6 +4,7 @@ hCore is a well coded api package which collects all "h" apis in one.
 hCore (in a nutshell) gives you a chance to:
 * Registering your **commands** independent from plugin.yml
 * Managing your **databases** easily
+* Creating **NPCs** and managing easily
 * Creating and managing client-side **holograms** easily
 * Sending and managing **titles, action bars, boss bars** easily
 * Sending/Listening **packets** easily
