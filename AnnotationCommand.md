@@ -1,6 +1,6 @@
 # How To Use
 
-## Command System
+## Annotation Command System
 
 With this feature you don't need plugin.yml anymore.
 
