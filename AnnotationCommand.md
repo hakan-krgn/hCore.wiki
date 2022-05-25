@@ -7,7 +7,7 @@ With this feature you don't need plugin.yml anymore.
 Just type the command name in the BaseCommand annotation; HCommands will take care of that for you.
 Also, HCommands provides automatic tab completion for subcommands without any effort.
 
-## Example:
+## Example
 
 ```java
 @BaseCommand(
