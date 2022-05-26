@@ -10,6 +10,7 @@
 * [Hologram](https://github.com/hakan-krgn/hCore/wiki/Hologram)
 * [Message](https://github.com/hakan-krgn/hCore/wiki/Message)
 * [Packet](https://github.com/hakan-krgn/hCore/wiki/Packet)
+* [Event Subscriber](https://github.com/hakan-krgn/hCore/wiki/EventSubscriber)
 * [Particle](https://github.com/hakan-krgn/hCore/wiki/Particle)
 * [Renderer](https://github.com/hakan-krgn/hCore/wiki/Renderer)
 * [Scheduler](https://github.com/hakan-krgn/hCore/wiki/Scheduler)
