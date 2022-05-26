@@ -35,7 +35,7 @@ public class ExampleMongoProvider implements DatabaseProvider<Example> {
         List<Example> examples = new ArrayList<>();
         this.collection.find().into(new ArrayList<>())
                 .forEach(document -> examples.add(new example(document)));
-        return Examples;
+        return examples;
     }
 
     @Nonnull
