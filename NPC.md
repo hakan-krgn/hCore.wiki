@@ -9,7 +9,6 @@ Let's create an NPC with hCore
 ```java 
 HNPC npc = HNPCHandler.build(id)
         .showEveryone(false)
-        .addViewers(player.getUniqueId())
         .location(location)
         .lines(lines)
         .skin(player.getName())
@@ -23,7 +22,11 @@ npc.setEquipment(HNPC.EquipmentType.CHEST, new ItemStack(Material.DIAMOND_CHESTP
 npc.setEquipment(HNPC.EquipmentType.LEGS, new ItemStack(Material.LEATHER_LEGGINGS));
 ```
 
-Our NPC is ready but nobody can see it for now.
+Our NPC is ready but nobody can see it for now. We can add viewer to NPC.
+
+```java
+npc.addViewers(player.getUniqueId());
+```
 
 ## Example
 
