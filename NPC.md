@@ -7,7 +7,7 @@ With this system you can create and manage client-side NPCs easily.
 Let's create an NPC with hCore
 
 ```java 
-HNPC npc = HNPCHandler.build(id)
+HNPC npc = HCore.buildNpc(id)
         .showEveryone(false)
         .location(location)
         .lines(lines)
@@ -36,7 +36,7 @@ public void create(Player player) {
     Location location = player.getLocation();
     List<String> lines = Arrays.asList("this is a", "client-side npc", "with client-side hologram");
 
-    HNPC npc = HNPCHandler.build(id)
+    HNPC npc = HCore.buildNpc(id)
             .showEveryone(false)
             .addViewers(player.getUniqueId())
             .location(location)
