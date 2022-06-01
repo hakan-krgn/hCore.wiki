@@ -20,6 +20,6 @@
 * [`Inventory`](https://github.com/hakan-krgn/hCore/wiki/Inventory) - Inventory system for creating and opening special inventories for players.
 * [`Sign`](https://github.com/hakan-krgn/hCore/wiki/Sign) - Sign system for receiving input from the player.
 * [`WorldBorder`](https://github.com/hakan-krgn/hCore/wiki/WorldBorder) - WorldBorder system to display WorldBorder client-side.
-* [`ItemBuilder`](https://github.com/hakan-krgn/hCore/wiki/HItemBuilder) - HItemBuilder class for creating item stacks and manage stacks easily.
-* [`Yaml`](https://github.com/hakan-krgn/hCore/wiki/HYaml) - Basic yaml system for creating and manage YAMLs easily.
-* [`Spam`](https://github.com/hakan-krgn/hCore/wiki/HSpam) - Spam system to check if the given ID is spamming.
+* [`ItemBuilder`](https://github.com/hakan-krgn/hCore/wiki/ItemBuilder) - HItemBuilder class for creating item stacks and manage stacks easily.
+* [`Yaml`](https://github.com/hakan-krgn/hCore/wiki/Yaml) - Basic yaml system for creating and manage YAMLs easily.
+* [`Spam`](https://github.com/hakan-krgn/hCore/wiki/Spam) - Spam system to check if the given ID is spamming.
