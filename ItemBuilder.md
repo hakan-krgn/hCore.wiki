@@ -1,6 +1,6 @@
 # How To Use
 
-## HItemStack
+## HItemBuilder
 
 HItemBuilder class is a builder class for creating stack basicly. With this feature you can easily create and manage items.
 
