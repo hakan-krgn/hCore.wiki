@@ -1,6 +1,6 @@
 # How To Use
 
-## HYaml
+## Yaml
 
 HYaml is a new way to manage yamls easily.
 
