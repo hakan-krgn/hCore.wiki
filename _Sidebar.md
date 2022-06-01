@@ -8,7 +8,7 @@
 * [NPC](https://github.com/hakan-krgn/hCore/wiki/NPC)
 * [Database](https://github.com/hakan-krgn/hCore/wiki/Database)
 * [Hologram](https://github.com/hakan-krgn/hCore/wiki/Hologram)
-* [HScoreboard](https://github.com/hakan-krgn/hCore/wiki/HScoreboard)
+* [Scoreboard](https://github.com/hakan-krgn/hCore/wiki/HScoreboard)
 * [Message](https://github.com/hakan-krgn/hCore/wiki/Message)
 * [Packet](https://github.com/hakan-krgn/hCore/wiki/Packet)
 * [Event Subscriber](https://github.com/hakan-krgn/hCore/wiki/EventSubscriber)
