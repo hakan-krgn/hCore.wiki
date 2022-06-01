@@ -1,6 +1,6 @@
 # How To Use
 
-## HSpam 
+## Spam 
 
 Check the player is spamming or not.
 
