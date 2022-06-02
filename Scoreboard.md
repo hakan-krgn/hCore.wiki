@@ -9,7 +9,7 @@ shows scoreboards to players without any flick.
 
 ```java
 public void createScoreboard(Player player) {
-    HScoreboard scoreboard = HScoreboard.create(player); //we created a HScoreboard object for player
+    HScoreboard scoreboard = HCore.createScoreboard(player); //we created a HScoreboard object for player
 
     scoreboard.setTitle("Scoreboard"); //sets title of scoreboard
     scoreboard.expire(10, TimeUnit.MINUTES); //this scoreboard will delete in 10 minutes
