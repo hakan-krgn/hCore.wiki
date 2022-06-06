@@ -49,6 +49,6 @@ public void create(Player player) {
     npc.expire(15, TimeUnit.SECONDS); //our npc will remove in 15 seconds
 
     HCore.syncScheduler().after(20 * 5)
-            .run(() -> npc.walk(player.getLocation(), 0.25)); //our npc will walk to player in 5 seconds with speed 0.25
+            .run(() -> npc.walk(player.getLocation(), 0.25)); //our npc will walk to player 5 seconds later with speed 0.25
 }
 ```
