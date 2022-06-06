@@ -1,7 +1,7 @@
 # Navigation
 ## Introduction
 * [`What is hCore`](https://github.com/hakan-krgn/hCore/wiki/Introduction#what-is-hcore) - What is hCore and what does it do.
-* [`How to Use hCore`](https://github.com/hakan-krgn/hCore/wiki/Introduction#how-to-initialize-hcore-to-your-plugin) How to initialize hCore to your plugin.
+* [`How to Use hCore`](https://github.com/hakan-krgn/hCore/wiki/Introduction#how-to-initialize-hcore-to-your-plugin) - How to initialize hCore to your plugin.
 
 
 ## Features
