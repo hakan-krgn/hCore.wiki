@@ -16,6 +16,7 @@
 * [Renderer](https://github.com/hakan-krgn/hCore/wiki/Renderer)
 * [Scheduler](https://github.com/hakan-krgn/hCore/wiki/Scheduler)
 * [Inventory](https://github.com/hakan-krgn/hCore/wiki/Inventory)
+* [Anvil](https://github.com/hakan-krgn/hCore/wiki/Anvil)
 * [Sign](https://github.com/hakan-krgn/hCore/wiki/Sign)
 * [WorldBorder](https://github.com/hakan-krgn/hCore/wiki/WorldBorder)
 * [ItemBuilder](https://github.com/hakan-krgn/hCore/wiki/HItemBuilder)
