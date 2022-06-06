@@ -1,4 +1,4 @@
-# What is HCore
+# What is hCore
 hCore is a well coded api package which collects all "h" apis in one.
 
 hCore (in a nutshell) gives you a chance to:
@@ -22,7 +22,7 @@ hCore (in a nutshell) gives you a chance to:
 
 
 
-# How To Initialize HCore To Your Plugin
+# How To Initialize hCore To Your Plugin
 If hCore.jar doesn't exist in your plugins folder, you have to just go through your plugin's main class and add
 
 (otherwise you dont need to do anything to initialize HCore)
