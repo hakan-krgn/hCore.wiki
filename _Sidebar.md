@@ -20,5 +20,5 @@
 * [Sign](https://github.com/hakan-krgn/hCore/wiki/Sign)
 * [WorldBorder](https://github.com/hakan-krgn/hCore/wiki/WorldBorder)
 * [ItemBuilder](https://github.com/hakan-krgn/hCore/wiki/ItemBuilder)
-* [Yaml](https://github.com/hakan-krgn/hCore/wiki/HYaml)
-* [Spam](https://github.com/hakan-krgn/hCore/wiki/HSpam)
+* [Yaml](https://github.com/hakan-krgn/hCore/wiki/Yaml)
+* [Spam](https://github.com/hakan-krgn/hCore/wiki/Spam)
