@@ -7,7 +7,7 @@ With this system you can create and manage client-side NPCs easily.
 Let's create an NPC with hCore
 
 ```java 
-HNPC npc = HCore.buildNpc(id)
+HNPC npc = HCore.npcBuilder(id)
         .showEveryone(false)
         .location(location)
         .lines(lines)
