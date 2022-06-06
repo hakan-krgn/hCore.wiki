@@ -13,6 +13,7 @@ hCore (in a nutshell) gives you a chance to:
 * **Rendering** and sending package to closest players easily.
 * Creating new **schedulers** easily.
 * Creating and managing **advanced inventories** with **pagination** system.
+* Getting inputs from player via **anvil gui**.
 * Getting inputs from player via **sign gui**.
 * Creating client-side **world borders** for players.
 * Creating and managing **itemstacks** easily via **HItemStack** class.
