@@ -16,6 +16,6 @@ public void open(Player player) {
             .title("Here is inventory title") //anvil title
             .text("Here is input text") //text of input area
             .build(); //builds the HAnvil class
-    anvil.open();
+    anvil.open(); //opens anvil to player
 }
 ```
