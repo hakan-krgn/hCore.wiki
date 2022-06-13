@@ -25,7 +25,7 @@ hCore (in a nutshell) gives you a chance to:
 # How to initialize hCore to your plugin
 If hCore.jar doesn't exist in your plugins folder, you have to just go through your plugin's main class and add
 
-(otherwise you dont need to do anything to initialize HCore)
+(otherwise you dont need to do anything to initialize hCore)
 
 `HCore.initialize(plugin)`
 
