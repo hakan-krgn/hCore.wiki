@@ -7,7 +7,7 @@ With this system you can create and manage client-side holograms easily.
 Let's create an hologram with hCore
 
 ```java 
-HHologram myHologram = HCore.createHologram("MyHologram", player.getLocation());
+Hologram myHologram = HCore.hologramBuilder("MyHologram").location(player.getLocation()).build();
 ```
 
 and then let's add some lines to it
